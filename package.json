@@ -1,0 +1,41 @@
+{
+  "name": "prettier-php-html",
+  "version": "0.1.0",
+  "description": "Prettier plugin and CLI that formats PHP files: the PHP with @prettier/plugin-php, the HTML, CSS and JS around it with Prettier.",
+  "type": "module",
+  "main": "./src/plugin.js",
+  "exports": {
+    ".": "./src/plugin.js",
+    "./format": "./src/format.js"
+  },
+  "bin": {
+    "prettier-php-html": "./bin/prettier-php-html.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": [
+    "prettier",
+    "prettier-plugin",
+    "php",
+    "html",
+    "formatter"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@prettier/plugin-php": "^0.26.0"
+  },
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
